@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" fill="black">
+  
+  <!-- Roof -->
+  <path d="M20 40 L50 10 L80 40" stroke="black" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- N letter -->
+  <text x="30" y="60"
+        font-family="Georgia, serif"
+        font-size="48"
+        font-weight="700">
+    N
+  </text>
+
+  <!-- Brand name -->
+  <text x="100" y="55"
+        font-family="Georgia, serif"
+        font-size="40"
+        font-weight="500">
+    Nestora
+  </text>
+
+</svg>
